@@ -19,15 +19,6 @@ const productos = [
   },
   {
     id: 3,
-    nombre: "Extracto de Caléndula",
-    descripcion: "Propiedades antiinflamatorias y cicatrizantes concentradas en su máxima expresión. Ideal para pieles sensibles e irritadas.",
-    categoria: "Extracto",
-    tag: "Calmante natural",
-    icono: "🌼",
-    disponible: true
-  },
-  {
-    id: 4,
     nombre: "Crema Restauradora",
     descripcion: "Textura sedosa enriquecida con aceites vegetales y extractos botánicos que regeneran y nutren en profundidad.",
     categoria: "Tratamiento",
@@ -36,7 +27,7 @@ const productos = [
     disponible: true
   },
   {
-    id: 5,
+    id: 4,
     nombre: "Tónico Floral",
     descripcion: "Equilibra el pH de la piel con agua floral pura. Prepara tu rostro para recibir los activos naturales de tu rutina.",
     categoria: "Tónico",
@@ -45,7 +36,7 @@ const productos = [
     disponible: true
   },
   {
-    id: 6,
+    id: 5,
     nombre: "Aceite Facial Seco",
     descripcion: "Mezcla de aceites botánicos de rápida absorción. Aporta luminosidad sin sensación grasa, perfecto para uso diario.",
     categoria: "Tratamiento",
